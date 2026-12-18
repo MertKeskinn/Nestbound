@@ -1,0 +1,2 @@
+# Unity editor layout files (.wlt) are misdetected as Mathematica on GitHub
+*.wlt linguist-detectable=false
